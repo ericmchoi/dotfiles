@@ -1,0 +1,16 @@
+[[language]]
+name = "bash"
+indent = { tab-width = 4, unit = "    " }
+
+[[language]]
+name = "yaml"
+language-servers = ["yaml-language-server"]
+
+[[language]]
+name = "hcl"
+file-types = ["tf", "tfvars", "tofu", "hcl"]
+language-servers = ["terraform-ls"]
+
+[[language]]
+name = "starlark"
+language-servers = []
